@@ -14,7 +14,7 @@ metadata:
   upstream: "mattpocock/skills"
   upstream-path: "skills/productivity/grilling"
   upstream-ref: "main"
-  upstream-sha: 4ae2317ddb22b046e26455e4f9c9b3aaaf62212d
+  upstream-sha: 255351f0a1d3a3a1b6fcf87200c1110f5e8c5777
 ---
 
 <!-- Based on https://github.com/mattpocock/skills (MIT License, Copyright (c) 2026 Matt Pocock) -->
