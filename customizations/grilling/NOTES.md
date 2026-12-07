@@ -8,6 +8,23 @@
 
 ## Entries
 
+### 2026-12-07 — upstream 3e16bfae (PR #70)
+
+255351f0 → 3e16bfae の sync。
+
+- upstream の変更点: 事実調査の段落から「Don't block on it: a running
+  exploration is an unsettled prerequisite, ... ask the rest of the frontier
+  now.」の 1 文を削除（upstream #1553 "grilling: stop asking questions while
+  sub-agents explore"）。sub-agent の調査中に残りの frontier を先に質問する
+  運用をやめる意図。
+- 当リポジトリの対応: 同じ 1 文を削除して取り込み。ローカル独自の
+  「look it up yourself, and dispatch a sub-agent ... when the search is broad
+  enough to be worth it」の言い回しと ~80 char 幅の wrap 方針は維持。
+  `metadata.upstream-sha` を更新（bot commit）。
+- ATTRIBUTION.md: 更新不要。
+- 補足: 前回の PR #69（4ae2317d → 255351f0）は `grilling` 配下に upstream
+  差分がなく、`metadata.upstream-sha` の更新のみだった（NOTES 未記載分）。
+
 ### 2026-11-02 — upstream 4ae2317d (PR #65)
 
 5beb35b0 → 4ae2317d の sync。
