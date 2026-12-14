@@ -8,6 +8,18 @@
 
 ## Entries
 
+### 2026-12-14 — upstream dc4eb4d7 (PR #71)
+
+3e16bfae → dc4eb4d7 の sync。PR #70 (→ 3e16bfae) の内容も含めて本 PR で
+取り込むため、#70 は本 PR merge 後にクローズする想定。
+
+- upstream の変更点: 終了条件の文に「every fact looked up」を追加
+  （upstream #1574 "grilling: done means every fact looked up"）。
+  事実の調査を残したまま session を終えないことを明示する意図。
+- 当リポジトリの対応: 同じ句を追加して取り込み（~80 char 幅で re-wrap）。
+  `metadata.upstream-sha` を更新（bot commit）。
+- ATTRIBUTION.md: 更新不要。
+
 ### 2026-12-07 — upstream 3e16bfae (PR #70)
 
 255351f0 → 3e16bfae の sync。
