@@ -8,6 +8,17 @@
 
 ## Entries
 
+### 2026-12-21 — upstream 6634aff3 (PR #72)
+
+dc4eb4d7 → 6634aff3 の sync。dc4eb4d7 以降、`grilling` 配下に upstream 差分は
+なく（wayfinder / out-of-scope 等の他 skill の変更のみ）、内容は PR #71 と同じ。
+#70 (→ 3e16bfae) と #71 (→ dc4eb4d7) の変更を本 PR でまとめて取り込み、
+#70・#71 は本 PR merge 後にクローズする想定。
+
+- 当リポジトリの対応: #70・#71 の follow-up commit を本 PR に積み直し、
+  `metadata.upstream-sha` を 6634aff3 に更新（bot commit）。
+- ATTRIBUTION.md: 更新不要。
+
 ### 2026-12-14 — upstream dc4eb4d7 (PR #71)
 
 3e16bfae → dc4eb4d7 の sync。PR #70 (→ 3e16bfae) の内容も含めて本 PR で
