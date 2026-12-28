@@ -11,7 +11,7 @@
 ### 2026-12-28 — upstream a4351dd7 (PR #73)
 
 6634aff3 → a4351dd7 の sync。この区間の `grilling` は正味の差分なし。
-#70〜#72 の変更を本 PR でまとめて取り込み、3 件とも本 PR merge 後に
+PR #70〜#72 の変更を本 PR でまとめて取り込み、3 件とも本 PR merge 後に
 クローズする想定。
 
 - upstream の変更点: 終了条件を変える #1651（要約で止まり、明示の依頼が
@@ -25,8 +25,8 @@
 
 dc4eb4d7 → 6634aff3 の sync。dc4eb4d7 以降、`grilling` 配下に upstream 差分は
 なく（wayfinder / out-of-scope 等の他 skill の変更のみ）、内容は PR #71 と同じ。
-#70 (→ 3e16bfae) と #71 (→ dc4eb4d7) の変更を本 PR でまとめて取り込み、
-#70・#71 は本 PR merge 後にクローズする想定。
+PR #70 (→ 3e16bfae) と #71 (→ dc4eb4d7) の変更を本 PR でまとめて取り込み、
+両 PR は本 PR merge 後にクローズする想定。
 
 - 当リポジトリの対応: #70・#71 の follow-up commit を本 PR に積み直し、
   `metadata.upstream-sha` を 6634aff3 に更新（bot commit）。
