@@ -8,6 +8,19 @@
 
 ## Entries
 
+### 2026-12-28 — upstream a4351dd7 (PR #73)
+
+6634aff3 → a4351dd7 の sync。この区間の `grilling` は正味の差分なし。
+#70〜#72 の変更を本 PR でまとめて取り込み、3 件とも本 PR merge 後に
+クローズする想定。
+
+- upstream の変更点: 終了条件を変える #1651（要約で止まり、明示の依頼が
+  あってから動く）が入ったが、#1653 で同区間内に revert された。
+- 当リポジトリの対応: #70・#71・#72 の follow-up commit を本 PR に積み直し、
+  `metadata.upstream-sha` を a4351dd7 に更新（bot commit）。
+- ATTRIBUTION.md: 更新不要。
+- 次回 sync 時の注意: #1651 は revert 済みなので取り込まないこと。
+
 ### 2026-12-21 — upstream 6634aff3 (PR #72)
 
 dc4eb4d7 → 6634aff3 の sync。dc4eb4d7 以降、`grilling` 配下に upstream 差分は
